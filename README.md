@@ -64,3 +64,20 @@ $ forge --help
 $ anvil --help
 $ cast --help
 ```
+forge init
+forge init --force . (if incase already exist foundry)
+
+forge test -vv // number of consolesf
+forge test
+source .env
+echo $Sepolia_RPC_URL
+forge test --fork-url $Sepolia_RPC_URL  
+forge coverage --fork-url $Sepolia_RPC_URL // how many lines getting tested
+forge coverage
+forge snapshot
+chiesel    // for solidity in terminal
+forge snapshot -m testWithdrawFromMultipleFunders
+forge inspect FundMe storageLayout  //storage location check
+memory and storage two storage location
+
+Makefile to run commands make ...
